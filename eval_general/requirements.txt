@@ -1,4 +1,4 @@
-fschat[llm-judge]==0.2.31
+fschat[llm-judge]==0.2.36
 tqdm
 numpy
 jsonlines
